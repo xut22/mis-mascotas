@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f6f5f9" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#121017" media="(prefers-color-scheme: dark)">
+  <title>Mis Mascotas</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="top">
+    <button class="icon-btn" data-act="back" aria-label="Volver" id="backBtn" hidden></button>
+    <h1 id="title">Inicio</h1>
+    <button class="icon-btn" data-act="settings" aria-label="Ajustes" id="settingsBtn"></button>
+  </header>
+
+  <main id="view" tabindex="-1"></main>
+
+  <button id="fab" class="fab" data-act="add" aria-label="Agregar"></button>
+  <nav class="tabs" id="tabs" aria-label="Secciones"></nav>
+
+  <div id="sheet" hidden></div>
+  <div id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

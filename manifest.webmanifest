@@ -1,0 +1,18 @@
+{
+  "id": "/mis-mascotas/",
+  "name": "Mis Mascotas",
+  "short_name": "Mis Mascotas",
+  "description": "Vacunas, desparasitaciones y citas de tus mascotas, guardadas en tu dispositivo.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f6f5f9",
+  "theme_color": "#6a4bd1",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
